@@ -1,0 +1,44 @@
+﻿using Microsoft.EntityFrameworkCore;
+
+namespace BankAppWA.Infrastructure
+{
+    public class BankDbConnection : DbContext
+    {
+        public DbSet<AccountsTable> Accounts { get; set; }
+        public DbSet<AccountTypeTable> AccountType { get; set; }
+        public DbSet<PersonsTable> Persons { get; set; }
+        public DbSet<AccountBalanceTable> AccountBalance { get; set; }
+        public DbSet<LoginTable> Login { get; set; }
+
+        protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+        {
+            string path = @"D:\STUDY\BANKAPPWA\BankAppDB.db";
+      
+            optionsBuilder.UseSqlite($"Filename={path}");
+            optionsBuilder.UseLazyLoadingProxies().UseSqlite($"Filename={path}");
+        }
+
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            modelBuilder.Entity<AccountsTable>()
+                .HasOne(a => a.AccountTypeTable)
+                .WithMany()
+                .HasForeignKey(a => a.AccountTypeId);
+
+            modelBuilder.Entity<AccountsTable>()
+                .HasOne(p => p.PersonsTable)
+                .WithMany()
+                .HasForeignKey(a => a.PersonId);
+
+            modelBuilder.Entity<AccountBalanceTable>()
+                .HasOne(a => a.AccountsTable)
+                .WithMany()
+                .HasForeignKey(a => a.AccountId);
+
+            modelBuilder.Entity<LoginTable>()
+                .HasOne(p => p.PersonsTable)
+                .WithMany()
+                .HasForeignKey(l => l.PersonId);
+        }
+    }
+}

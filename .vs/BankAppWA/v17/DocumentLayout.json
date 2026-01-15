@@ -1,0 +1,428 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\study\\BankAppWA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|d:\\study\\bankappwa\\bankappwa.services\\accountservices\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|solutionrelative:bankappwa.services\\accountservices\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5940D5E4-E271-4269-BD6C-C53B4B4E6A29}|BankAppWA\\BankAppWA.csproj|d:\\study\\bankappwa\\bankappwa\\middleware\\globalexeptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5940D5E4-E271-4269-BD6C-C53B4B4E6A29}|BankAppWA\\BankAppWA.csproj|solutionrelative:bankappwa\\middleware\\globalexeptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|d:\\study\\bankappwa\\bankappwa.services\\exceptions\\transferingmoneyexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|solutionrelative:bankappwa.services\\exceptions\\transferingmoneyexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|d:\\study\\bankappwa\\bankappwa.services\\exceptions\\creatingaccountexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|solutionrelative:bankappwa.services\\exceptions\\creatingaccountexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5940D5E4-E271-4269-BD6C-C53B4B4E6A29}|BankAppWA\\BankAppWA.csproj|d:\\study\\bankappwa\\bankappwa\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5940D5E4-E271-4269-BD6C-C53B4B4E6A29}|BankAppWA\\BankAppWA.csproj|solutionrelative:bankappwa\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|d:\\study\\bankappwa\\bankappwa.services\\personservices\\personservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|solutionrelative:bankappwa.services\\personservices\\personservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|d:\\study\\bankappwa\\bankappwa.services\\balanceservices\\balanceopertionsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|solutionrelative:bankappwa.services\\balanceservices\\balanceopertionsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5940D5E4-E271-4269-BD6C-C53B4B4E6A29}|BankAppWA\\BankAppWA.csproj|d:\\study\\bankappwa\\bankappwa\\controllers\\personscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5940D5E4-E271-4269-BD6C-C53B4B4E6A29}|BankAppWA\\BankAppWA.csproj|solutionrelative:bankappwa\\controllers\\personscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|d:\\study\\bankappwa\\bankappwa.services\\exceptions\\insufficientfundsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|solutionrelative:bankappwa.services\\exceptions\\insufficientfundsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|d:\\study\\bankappwa\\bankappwa.services\\exceptions\\accountexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|solutionrelative:bankappwa.services\\exceptions\\accountexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|d:\\study\\bankappwa\\bankappwa.services\\exceptions\\personexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|solutionrelative:bankappwa.services\\exceptions\\personexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5940D5E4-E271-4269-BD6C-C53B4B4E6A29}|BankAppWA\\BankAppWA.csproj|d:\\study\\bankappwa\\bankappwa\\controllers\\balancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5940D5E4-E271-4269-BD6C-C53B4B4E6A29}|BankAppWA\\BankAppWA.csproj|solutionrelative:bankappwa\\controllers\\balancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74D9D11B-EB1D-401E-A29F-A8A19B187C7C}|BankAppWA.Core\\BankAppWA.Core.csproj|d:\\study\\bankappwa\\bankappwa.core\\balancemodels\\transfermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74D9D11B-EB1D-401E-A29F-A8A19B187C7C}|BankAppWA.Core\\BankAppWA.Core.csproj|solutionrelative:bankappwa.core\\balancemodels\\transfermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74D9D11B-EB1D-401E-A29F-A8A19B187C7C}|BankAppWA.Core\\BankAppWA.Core.csproj|d:\\study\\bankappwa\\bankappwa.core\\accountmodels\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74D9D11B-EB1D-401E-A29F-A8A19B187C7C}|BankAppWA.Core\\BankAppWA.Core.csproj|solutionrelative:bankappwa.core\\accountmodels\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|d:\\study\\bankappwa\\bankappwa.services\\accountservices\\accounttypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|solutionrelative:bankappwa.services\\accountservices\\accounttypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74D9D11B-EB1D-401E-A29F-A8A19B187C7C}|BankAppWA.Core\\BankAppWA.Core.csproj|d:\\study\\bankappwa\\bankappwa.core\\accountmodels\\accountviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74D9D11B-EB1D-401E-A29F-A8A19B187C7C}|BankAppWA.Core\\BankAppWA.Core.csproj|solutionrelative:bankappwa.core\\accountmodels\\accountviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74D9D11B-EB1D-401E-A29F-A8A19B187C7C}|BankAppWA.Core\\BankAppWA.Core.csproj|d:\\study\\bankappwa\\bankappwa.core\\personmodels\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74D9D11B-EB1D-401E-A29F-A8A19B187C7C}|BankAppWA.Core\\BankAppWA.Core.csproj|solutionrelative:bankappwa.core\\personmodels\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E1B36ED-4A2D-43E2-A42D-33E871ED5AB7}|BankAppWA.Infrastructure\\BankAppWA.Infrastructure.csproj|d:\\study\\bankappwa\\bankappwa.infrastructure\\bankdbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E1B36ED-4A2D-43E2-A42D-33E871ED5AB7}|BankAppWA.Infrastructure\\BankAppWA.Infrastructure.csproj|solutionrelative:bankappwa.infrastructure\\bankdbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A44972B7-4C57-4A2A-B1D5-884030B3CACC}|BankAppWA.Shared\\BankAppWA.Shared.csproj|d:\\study\\bankappwa\\bankappwa.shared\\generatedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A44972B7-4C57-4A2A-B1D5-884030B3CACC}|BankAppWA.Shared\\BankAppWA.Shared.csproj|solutionrelative:bankappwa.shared\\generatedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A44972B7-4C57-4A2A-B1D5-884030B3CACC}|BankAppWA.Shared\\BankAppWA.Shared.csproj|d:\\study\\bankappwa\\bankappwa.shared\\checks\\generalchecks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A44972B7-4C57-4A2A-B1D5-884030B3CACC}|BankAppWA.Shared\\BankAppWA.Shared.csproj|solutionrelative:bankappwa.shared\\checks\\generalchecks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74D9D11B-EB1D-401E-A29F-A8A19B187C7C}|BankAppWA.Core\\BankAppWA.Core.csproj|d:\\study\\bankappwa\\bankappwa.core\\accountmodels\\accountcreatingmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74D9D11B-EB1D-401E-A29F-A8A19B187C7C}|BankAppWA.Core\\BankAppWA.Core.csproj|solutionrelative:bankappwa.core\\accountmodels\\accountcreatingmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74D9D11B-EB1D-401E-A29F-A8A19B187C7C}|BankAppWA.Core\\BankAppWA.Core.csproj|d:\\study\\bankappwa\\bankappwa.core\\personmodels\\personviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74D9D11B-EB1D-401E-A29F-A8A19B187C7C}|BankAppWA.Core\\BankAppWA.Core.csproj|solutionrelative:bankappwa.core\\personmodels\\personviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A44972B7-4C57-4A2A-B1D5-884030B3CACC}|BankAppWA.Shared\\BankAppWA.Shared.csproj|d:\\study\\bankappwa\\bankappwa.shared\\checks\\balancechecks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A44972B7-4C57-4A2A-B1D5-884030B3CACC}|BankAppWA.Shared\\BankAppWA.Shared.csproj|solutionrelative:bankappwa.shared\\checks\\balancechecks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5940D5E4-E271-4269-BD6C-C53B4B4E6A29}|BankAppWA\\BankAppWA.csproj|d:\\study\\bankappwa\\bankappwa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5940D5E4-E271-4269-BD6C-C53B4B4E6A29}|BankAppWA\\BankAppWA.csproj|solutionrelative:bankappwa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreatingAccountException.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Services\\Exceptions\\CreatingAccountException.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Services\\Exceptions\\CreatingAccountException.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Services\\Exceptions\\CreatingAccountException.cs",
+              "RelativeToolTip": "BankAppWA.Services\\Exceptions\\CreatingAccountException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:38:15.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GlobalExeptionHandlingMiddleware.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA\\Middleware\\GlobalExeptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "BankAppWA\\Middleware\\GlobalExeptionHandlingMiddleware.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA\\Middleware\\GlobalExeptionHandlingMiddleware.cs",
+              "RelativeToolTip": "BankAppWA\\Middleware\\GlobalExeptionHandlingMiddleware.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDcAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T15:16:14.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PersonsController.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA\\Controllers\\PersonsController.cs",
+              "RelativeDocumentMoniker": "BankAppWA\\Controllers\\PersonsController.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA\\Controllers\\PersonsController.cs",
+              "RelativeToolTip": "BankAppWA\\Controllers\\PersonsController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T15:03:21.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountsController.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA\\Controllers\\AccountsController.cs",
+              "RelativeDocumentMoniker": "BankAppWA\\Controllers\\AccountsController.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA\\Controllers\\AccountsController.cs",
+              "RelativeToolTip": "BankAppWA\\Controllers\\AccountsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T15:07:01.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Services\\AccountServices\\AccountService.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Services\\AccountServices\\AccountService.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Services\\AccountServices\\AccountService.cs",
+              "RelativeToolTip": "BankAppWA.Services\\AccountServices\\AccountService.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAuwFoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T13:02:14.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TransferingMoneyException.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Services\\Exceptions\\TransferingMoneyException.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Services\\Exceptions\\TransferingMoneyException.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Services\\Exceptions\\TransferingMoneyException.cs",
+              "RelativeToolTip": "BankAppWA.Services\\Exceptions\\TransferingMoneyException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:39:39.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InsufficientFundsException.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Services\\Exceptions\\InsufficientFundsException.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Services\\Exceptions\\InsufficientFundsException.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Services\\Exceptions\\InsufficientFundsException.cs",
+              "RelativeToolTip": "BankAppWA.Services\\Exceptions\\InsufficientFundsException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T13:54:10.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PersonService.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Services\\PersonServices\\PersonService.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Services\\PersonServices\\PersonService.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Services\\PersonServices\\PersonService.cs",
+              "RelativeToolTip": "BankAppWA.Services\\PersonServices\\PersonService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T13:22:15.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BalanceOpertionsService.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Services\\BalanceServices\\BalanceOpertionsService.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Services\\BalanceServices\\BalanceOpertionsService.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Services\\BalanceServices\\BalanceOpertionsService.cs",
+              "RelativeToolTip": "BankAppWA.Services\\BalanceServices\\BalanceOpertionsService.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAewGgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T14:05:31.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Account.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Core\\AccountModels\\Account.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Core\\AccountModels\\Account.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Core\\AccountModels\\Account.cs",
+              "RelativeToolTip": "BankAppWA.Core\\AccountModels\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T12:46:47.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BalanceController.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA\\Controllers\\BalanceController.cs",
+              "RelativeDocumentMoniker": "BankAppWA\\Controllers\\BalanceController.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA\\Controllers\\BalanceController.cs",
+              "RelativeToolTip": "BankAppWA\\Controllers\\BalanceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:21:18.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PersonException.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Services\\Exceptions\\PersonException.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Services\\Exceptions\\PersonException.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Services\\Exceptions\\PersonException.cs",
+              "RelativeToolTip": "BankAppWA.Services\\Exceptions\\PersonException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T13:32:04.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountException.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Services\\Exceptions\\AccountException.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Services\\Exceptions\\AccountException.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Services\\Exceptions\\AccountException.cs",
+              "RelativeToolTip": "BankAppWA.Services\\Exceptions\\AccountException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T14:10:35.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TransferModel.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Core\\BalanceModels\\TransferModel.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Core\\BalanceModels\\TransferModel.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Core\\BalanceModels\\TransferModel.cs",
+              "RelativeToolTip": "BankAppWA.Core\\BalanceModels\\TransferModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T09:58:59.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AccountTypeService.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Services\\AccountServices\\AccountTypeService.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Services\\AccountServices\\AccountTypeService.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Services\\AccountServices\\AccountTypeService.cs",
+              "RelativeToolTip": "BankAppWA.Services\\AccountServices\\AccountTypeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T13:02:32.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AccountViewModel.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Core\\AccountModels\\AccountViewModel.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Core\\AccountModels\\AccountViewModel.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Core\\AccountModels\\AccountViewModel.cs",
+              "RelativeToolTip": "BankAppWA.Core\\AccountModels\\AccountViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:53:01.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Person.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Core\\PersonModels\\Person.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Core\\PersonModels\\Person.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Core\\PersonModels\\Person.cs",
+              "RelativeToolTip": "BankAppWA.Core\\PersonModels\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T12:48:59.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GeneralChecks.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Shared\\Checks\\GeneralChecks.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Shared\\Checks\\GeneralChecks.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Shared\\Checks\\GeneralChecks.cs",
+              "RelativeToolTip": "BankAppWA.Shared\\Checks\\GeneralChecks.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T13:37:18.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GenerateData.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Shared\\GenerateData.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Shared\\GenerateData.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Shared\\GenerateData.cs",
+              "RelativeToolTip": "BankAppWA.Shared\\GenerateData.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAMwBgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T13:35:31.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BankDbConnection.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Infrastructure\\BankDbConnection.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Infrastructure\\BankDbConnection.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Infrastructure\\BankDbConnection.cs",
+              "RelativeToolTip": "BankAppWA.Infrastructure\\BankDbConnection.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAApwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:28:16.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AccountCreatingModel.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Core\\AccountModels\\AccountCreatingModel.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Core\\AccountModels\\AccountCreatingModel.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Core\\AccountModels\\AccountCreatingModel.cs",
+              "RelativeToolTip": "BankAppWA.Core\\AccountModels\\AccountCreatingModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T07:11:27.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BalanceChecks.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Shared\\Checks\\BalanceChecks.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Shared\\Checks\\BalanceChecks.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Shared\\Checks\\BalanceChecks.cs",
+              "RelativeToolTip": "BankAppWA.Shared\\Checks\\BalanceChecks.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T14:19:07.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PersonViewModel.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Core\\PersonModels\\PersonViewModel.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Core\\PersonModels\\PersonViewModel.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Core\\PersonModels\\PersonViewModel.cs",
+              "RelativeToolTip": "BankAppWA.Core\\PersonModels\\PersonViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T12:38:12.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA\\Program.cs",
+              "RelativeDocumentMoniker": "BankAppWA\\Program.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA\\Program.cs",
+              "RelativeToolTip": "BankAppWA\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAEBVwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T15:28:47.995Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+D:\study\BankAppWA\BankAppWA.Core\bin\Debug\net8.0\BankAppWA.Core.deps.json
+D:\study\BankAppWA\BankAppWA.Core\bin\Debug\net8.0\BankAppWA.Core.dll
+D:\study\BankAppWA\BankAppWA.Core\bin\Debug\net8.0\BankAppWA.Core.pdb
+D:\study\BankAppWA\BankAppWA.Core\obj\Debug\net8.0\BankAppWA.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\study\BankAppWA\BankAppWA.Core\obj\Debug\net8.0\BankAppWA.Core.AssemblyInfoInputs.cache
+D:\study\BankAppWA\BankAppWA.Core\obj\Debug\net8.0\BankAppWA.Core.AssemblyInfo.cs
+D:\study\BankAppWA\BankAppWA.Core\obj\Debug\net8.0\BankAppWA.Core.csproj.CoreCompileInputs.cache
+D:\study\BankAppWA\BankAppWA.Core\obj\Debug\net8.0\BankAppWA.Core.dll
+D:\study\BankAppWA\BankAppWA.Core\obj\Debug\net8.0\refint\BankAppWA.Core.dll
+D:\study\BankAppWA\BankAppWA.Core\obj\Debug\net8.0\BankAppWA.Core.pdb
+D:\study\BankAppWA\BankAppWA.Core\obj\Debug\net8.0\ref\BankAppWA.Core.dll
+D:\study\BankAppWA\BankAppWA.Core\bin\Debug\net8.0\BankAppWA.Infrastructure.dll
+D:\study\BankAppWA\BankAppWA.Core\bin\Debug\net8.0\BankAppWA.Infrastructure.pdb
+D:\study\BankAppWA\BankAppWA.Core\obj\Debug\net8.0\BankAppWA.Core.csproj.AssemblyReference.cache
+D:\study\BankAppWA\BankAppWA.Core\obj\Debug\net8.0\BankAppW.29ABC8BA.Up2Date

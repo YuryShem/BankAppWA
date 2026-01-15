@@ -1,0 +1,11 @@
+D:\study\BankAppWA\BankAppWA.Services.Tests\bin\Debug\net8.0\BankAppWA.Services.Tests.deps.json
+D:\study\BankAppWA\BankAppWA.Services.Tests\bin\Debug\net8.0\BankAppWA.Services.Tests.dll
+D:\study\BankAppWA\BankAppWA.Services.Tests\bin\Debug\net8.0\BankAppWA.Services.Tests.pdb
+D:\study\BankAppWA\BankAppWA.Services.Tests\obj\Debug\net8.0\BankAppWA.Services.Tests.GeneratedMSBuildEditorConfig.editorconfig
+D:\study\BankAppWA\BankAppWA.Services.Tests\obj\Debug\net8.0\BankAppWA.Services.Tests.AssemblyInfoInputs.cache
+D:\study\BankAppWA\BankAppWA.Services.Tests\obj\Debug\net8.0\BankAppWA.Services.Tests.AssemblyInfo.cs
+D:\study\BankAppWA\BankAppWA.Services.Tests\obj\Debug\net8.0\BankAppWA.Services.Tests.csproj.CoreCompileInputs.cache
+D:\study\BankAppWA\BankAppWA.Services.Tests\obj\Debug\net8.0\BankAppWA.Services.Tests.dll
+D:\study\BankAppWA\BankAppWA.Services.Tests\obj\Debug\net8.0\refint\BankAppWA.Services.Tests.dll
+D:\study\BankAppWA\BankAppWA.Services.Tests\obj\Debug\net8.0\BankAppWA.Services.Tests.pdb
+D:\study\BankAppWA\BankAppWA.Services.Tests\obj\Debug\net8.0\ref\BankAppWA.Services.Tests.dll
