@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BankAppWA.Services")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a13846fb43ba707eb73da29099432ec9b36973a8")]
 [assembly: System.Reflection.AssemblyProductAttribute("BankAppWA.Services")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BankAppWA.Services")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

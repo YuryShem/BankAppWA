@@ -10,27 +10,29 @@ namespace BankAppWA.Controllers
     public class PersonsController : Controller
     {
         [HttpGet("{id}")]
-        public Person GetPerson(int id)
+        public PersonViewModel GetPersonView(int id)
         {
-            return PersonService.GetPerson(id);
+            return PersonService.GetPersonView(id);
         }
 
         [HttpGet]
-        public List<Person> GetPersons()
+        public List<PersonViewModel> GetPersons()
         {
             return PersonService.GetPersonsList(PersonService.GetDbPersonsList());
         }
 
         [HttpPost]
-        public Person CreatePerson([FromBody] PersonViewModel newPerson)
+        public PersonViewModel CreatePerson([FromBody] PersonViewModel newPerson)
         {
-            return PersonService.GetPerson(PersonService.CreatePerson(newPerson));
+            return PersonService.GetPersonView(PersonService.CreatePerson(newPerson));
         }
 
         [HttpPut("{id}")]
-        public Person ReplacePerson(int id, [FromBody] PersonViewModel person)
+        public PersonViewModel ReplacePerson(int id, [FromBody] PersonViewModel person)
         {
-            return PersonService.GetPerson(PersonService.UpdatePerson(id, person));
+            PersonService.UpdatePerson(id, person);
+
+            return PersonService.GetPersonView(id);
         }
 
         [HttpDelete("{id}")]

@@ -13,3 +13,4 @@ D:\study\BankAppWA\BankAppWA.Core\bin\Debug\net8.0\BankAppWA.Infrastructure.dll
 D:\study\BankAppWA\BankAppWA.Core\bin\Debug\net8.0\BankAppWA.Infrastructure.pdb
 D:\study\BankAppWA\BankAppWA.Core\obj\Debug\net8.0\BankAppWA.Core.csproj.AssemblyReference.cache
 D:\study\BankAppWA\BankAppWA.Core\obj\Debug\net8.0\BankAppW.29ABC8BA.Up2Date
+D:\study\BankAppWA\BankAppWA.Core\obj\Debug\net8.0\BankAppWA.Core.sourcelink.json

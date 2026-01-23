@@ -10,3 +10,4 @@ D:\study\BankAppWA\BankAppWA.Infrastructure\obj\Debug\net8.0\BankAppWA.Infrastru
 D:\study\BankAppWA\BankAppWA.Infrastructure\obj\Debug\net8.0\refint\BankAppWA.Infrastructure.dll
 D:\study\BankAppWA\BankAppWA.Infrastructure\obj\Debug\net8.0\BankAppWA.Infrastructure.pdb
 D:\study\BankAppWA\BankAppWA.Infrastructure\obj\Debug\net8.0\ref\BankAppWA.Infrastructure.dll
+D:\study\BankAppWA\BankAppWA.Infrastructure\obj\Debug\net8.0\BankAppWA.Infrastructure.sourcelink.json

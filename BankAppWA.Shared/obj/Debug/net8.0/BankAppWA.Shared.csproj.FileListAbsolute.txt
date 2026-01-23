@@ -13,3 +13,4 @@ D:\study\BankAppWA\BankAppWA.Shared\obj\Debug\net8.0\BankAppWA.Shared.dll
 D:\study\BankAppWA\BankAppWA.Shared\obj\Debug\net8.0\refint\BankAppWA.Shared.dll
 D:\study\BankAppWA\BankAppWA.Shared\obj\Debug\net8.0\BankAppWA.Shared.pdb
 D:\study\BankAppWA\BankAppWA.Shared\obj\Debug\net8.0\ref\BankAppWA.Shared.dll
+D:\study\BankAppWA\BankAppWA.Shared\obj\Debug\net8.0\BankAppWA.Shared.sourcelink.json

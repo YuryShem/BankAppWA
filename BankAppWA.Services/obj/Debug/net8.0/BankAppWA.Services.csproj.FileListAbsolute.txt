@@ -17,3 +17,4 @@ D:\study\BankAppWA\BankAppWA.Services\bin\Debug\net8.0\BankAppWA.Shared.dll
 D:\study\BankAppWA\BankAppWA.Services\bin\Debug\net8.0\BankAppWA.Shared.pdb
 D:\study\BankAppWA\BankAppWA.Services\bin\Debug\net8.0\BankAppWA.Core.dll
 D:\study\BankAppWA\BankAppWA.Services\bin\Debug\net8.0\BankAppWA.Core.pdb
+D:\study\BankAppWA\BankAppWA.Services\obj\Debug\net8.0\BankAppWA.Services.sourcelink.json

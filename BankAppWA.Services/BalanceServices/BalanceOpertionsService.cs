@@ -36,9 +36,9 @@ namespace BankAppWA.Services.BalanceServices
                     context.SaveChanges();
                 }
             }
-            catch
+            catch (InvalidOperationException ex)
             {
-                throw new AccountException();
+                throw new AccountException(ex);
             }
         }
 

@@ -16,6 +16,7 @@ builder.Services.AddSwaggerGen(options =>
     options.SwaggerDoc("all", new OpenApiInfo { Title = "All APIs", Version = "v1" });
     options.SwaggerDoc("persons", new OpenApiInfo { Title = "Persons API", Version = "v1" });
     options.SwaggerDoc("accounts", new OpenApiInfo { Title = "Accounts API", Version = "v1" });
+    options.SwaggerDoc("balance", new OpenApiInfo { Title = "Balance API", Version = "v1" });
 
     options.DocInclusionPredicate((docName, apiDesc) =>
     {
@@ -30,6 +31,9 @@ builder.Services.AddSwaggerGen(options =>
                 return true;
 
             if (controllerType.Name.StartsWith("Accounts") && docName == "accounts")
+                return true;
+
+            if (controllerType.Name.StartsWith("Balance") && docName == "balance")
                 return true;
         }
 
@@ -54,6 +58,7 @@ if (app.Environment.IsDevelopment())
         c.SwaggerEndpoint("/swagger/all/swagger.json", "All APIs");
         c.SwaggerEndpoint("/swagger/persons/swagger.json", "Persons APIs");
         c.SwaggerEndpoint("/swagger/accounts/swagger.json", "Accounts APIs");
+        c.SwaggerEndpoint("/swagger/balance/swagger.json", "Balance APIs");
 
         c.ConfigObject.DisplayRequestDuration = true;
         c.ConfigObject.DocExpansion = DocExpansion.None;

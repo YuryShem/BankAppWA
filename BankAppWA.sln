@@ -9,11 +9,13 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankAppWA.Core", "BankAppWA
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankAppWA.Services", "BankAppWA.Services\BankAppWA.Services.csproj", "{976A0A97-0086-4ED6-A38E-EC9537A4AF97}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankAppWA.Services.Tests", "BankAppWA.Services.Tests\BankAppWA.Services.Tests.csproj", "{1769AB4F-CE63-489C-8A56-D3CA07E442D3}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankAppWA.Infrastructure", "BankAppWA.Infrastructure\BankAppWA.Infrastructure.csproj", "{1E1B36ED-4A2D-43E2-A42D-33E871ED5AB7}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankAppWA.Shared", "BankAppWA.Shared\BankAppWA.Shared.csproj", "{A44972B7-4C57-4A2A-B1D5-884030B3CACC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankAppWA.Shared.Tests", "BankAppWA.Shared.Tests\BankAppWA.Shared.Tests.csproj", "{C451E3F2-AC3D-4BAA-A55C-345C91B4A07F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankAppWA.Services.Tests", "BankAppWA.Services.Tests\BankAppWA.Services.Tests.csproj", "{FDA8018F-3DA8-454B-A603-07CB95BB368F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,10 +35,6 @@ Global
 		{976A0A97-0086-4ED6-A38E-EC9537A4AF97}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{976A0A97-0086-4ED6-A38E-EC9537A4AF97}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{976A0A97-0086-4ED6-A38E-EC9537A4AF97}.Release|Any CPU.Build.0 = Release|Any CPU
-		{1769AB4F-CE63-489C-8A56-D3CA07E442D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{1769AB4F-CE63-489C-8A56-D3CA07E442D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{1769AB4F-CE63-489C-8A56-D3CA07E442D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{1769AB4F-CE63-489C-8A56-D3CA07E442D3}.Release|Any CPU.Build.0 = Release|Any CPU
 		{1E1B36ED-4A2D-43E2-A42D-33E871ED5AB7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{1E1B36ED-4A2D-43E2-A42D-33E871ED5AB7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1E1B36ED-4A2D-43E2-A42D-33E871ED5AB7}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -45,6 +43,14 @@ Global
 		{A44972B7-4C57-4A2A-B1D5-884030B3CACC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A44972B7-4C57-4A2A-B1D5-884030B3CACC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A44972B7-4C57-4A2A-B1D5-884030B3CACC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C451E3F2-AC3D-4BAA-A55C-345C91B4A07F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C451E3F2-AC3D-4BAA-A55C-345C91B4A07F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C451E3F2-AC3D-4BAA-A55C-345C91B4A07F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C451E3F2-AC3D-4BAA-A55C-345C91B4A07F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FDA8018F-3DA8-454B-A603-07CB95BB368F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDA8018F-3DA8-454B-A603-07CB95BB368F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDA8018F-3DA8-454B-A603-07CB95BB368F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDA8018F-3DA8-454B-A603-07CB95BB368F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

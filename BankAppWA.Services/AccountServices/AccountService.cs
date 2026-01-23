@@ -12,6 +12,7 @@ namespace BankAppWA.Services.AccountServices
         public static AccountViewModel GetAccountView(int id)
         {
             AccountViewModel account = new AccountViewModel();
+
             try
             {
                 using (var context = new BankDbConnection())
@@ -26,9 +27,9 @@ namespace BankAppWA.Services.AccountServices
 
                 return account;
             }
-            catch (AccountException)
+            catch (NullReferenceException ex)
             {
-                throw;
+                throw new AccountException(ex);
             }
         }
 
@@ -49,21 +50,14 @@ namespace BankAppWA.Services.AccountServices
 
             return accounts;
         }
-        
+
         public static List<AccountsTable> GetDbAccounts(int personId)
         {
-            try
+            using (var context = new BankDbConnection())
             {
-                using (var context = new BankDbConnection())
-                {
-                    var dbAccounts = context.Accounts.Where(a => a.PersonId == personId).ToList();
+                var dbAccounts = context.Accounts.Where(a => a.PersonId == personId).ToList();
 
-                    return dbAccounts;
-                }
-            }
-            catch (PersonException)
-            {
-                throw;
+                return dbAccounts;
             }
         }
 
@@ -89,7 +83,7 @@ namespace BankAppWA.Services.AccountServices
                         AccountTypeId = account.AccountTypeId,
                         PersonId = account.PersonId,
                         TimeOfCreation = DateTime.Now,
-                        IBAN = GenerateData.CreateUniqueIBAN()
+                        IBAN = GeneratingData.CreateUniqueIBAN()
                     };
 
                     context.Accounts.Add(dbAccount);
@@ -114,11 +108,12 @@ namespace BankAppWA.Services.AccountServices
 
         public static void UpdateAccount(int accountId, string accountName)
         {
-            try {
+            try 
+            {
                 using (var context = new BankDbConnection())
                 {
                     var account = context.Accounts.Find(accountId);
-
+                    
                     account.AccountName = accountName;
                     context.SaveChanges();
                 }
@@ -143,9 +138,9 @@ namespace BankAppWA.Services.AccountServices
                     context.SaveChanges();
                 }
             }
-            catch (AccountException)
+            catch (InvalidOperationException ex)
             {
-                throw;
+                throw new AccountException(ex);
             }
         }
     }

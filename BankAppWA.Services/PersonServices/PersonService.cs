@@ -23,9 +23,9 @@ namespace BankAppWA.Services.PersonServices
 
                 return person;
             }
-            catch (PersonException)
+            catch (NullReferenceException ex)
             {
-                throw;
+                throw new PersonException(ex);
             }
         }
 
@@ -45,9 +45,9 @@ namespace BankAppWA.Services.PersonServices
 
                 return person;
             }
-            catch (PersonException)
+            catch (NullReferenceException ex)
             {
-                throw;
+                throw new PersonException();
             }
         }
 
@@ -60,16 +60,15 @@ namespace BankAppWA.Services.PersonServices
             }
         }
 
-        public static List<Person> GetPersonsList(List<PersonsTable> dbPersons)
+        public static List<PersonViewModel> GetPersonsList(List<PersonsTable> dbPersons)
         {
-            List<Person> persons = [];
+            List<PersonViewModel> persons = [];
             //Person person = new Person();
             
             foreach (var dbPerson in dbPersons)
             {
-                Person person = new Person();
+                PersonViewModel person = new PersonViewModel();
 
-                person.Id = dbPerson.PersonId;
                 person.Name= dbPerson.Name.Trim();
                 person.Surname= dbPerson.Surname.Trim();
                 persons.Add(person);
@@ -95,7 +94,7 @@ namespace BankAppWA.Services.PersonServices
             }
         }
 
-        public static int UpdatePerson(int personId, PersonViewModel person)
+        public static void UpdatePerson(int personId, PersonViewModel person)
         {
             try
             {
@@ -107,13 +106,11 @@ namespace BankAppWA.Services.PersonServices
                     dbPerson.Surname = person.Surname;
 
                     context.SaveChanges();
-
-                    return dbPerson.PersonId;
                 }
             }
-            catch (PersonException)
+            catch (NullReferenceException ex)
             {
-                throw;
+                throw new PersonException();
             }
         }
 
@@ -129,35 +126,10 @@ namespace BankAppWA.Services.PersonServices
                     context.SaveChanges();
                 }
             }
-            catch (PersonException)
+            catch (ArgumentNullException ex)
             {
-                throw;
+                throw new PersonException();
             }
         }
-
-        //public static void RegisterPerson(string name, string surname, string login, string password)
-        //{
-        //    using (var context = new BankDbConnection())
-        //    {
-        //        var person = new PersonsTable
-        //        {
-        //            Name = name,
-        //            Surname = surname
-        //        };
-
-        //        context.Persons.Add(person);
-        //        context.SaveChanges();
-
-        //        var logAndPassw = new LoginTable
-        //        {
-        //            Login = login,
-        //            Password = password,
-        //            PersonId = person.PersonId
-        //        };
-
-        //        context.Login.Add(logAndPassw);
-        //        context.SaveChanges();
-        //    }
-        //}
     }
 }

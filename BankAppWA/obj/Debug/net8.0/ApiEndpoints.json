@@ -279,7 +279,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.List\u00601[[BankAppWA.Core.PersonModels.Person, BankAppWA.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.List\u00601[[BankAppWA.Core.PersonModels.PersonViewModel, BankAppWA.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -305,7 +305,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "BankAppWA.Core.PersonModels.Person",
+        "Type": "BankAppWA.Core.PersonModels.PersonViewModel",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -317,7 +317,7 @@
   },
   {
     "ContainingType": "BankAppWA.Controllers.PersonsController",
-    "Method": "GetPerson",
+    "Method": "GetPersonView",
     "RelativePath": "api/persons/{id}",
     "HttpMethod": "GET",
     "IsController": true,
@@ -331,7 +331,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "BankAppWA.Core.PersonModels.Person",
+        "Type": "BankAppWA.Core.PersonModels.PersonViewModel",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -362,7 +362,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "BankAppWA.Core.PersonModels.Person",
+        "Type": "BankAppWA.Core.PersonModels.PersonViewModel",
         "MediaTypes": [
           "text/plain",
           "application/json",
