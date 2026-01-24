@@ -9,7 +9,7 @@ namespace BankAppWA.Services.Tests.BalanceServices
     public class BalanceOperationsServiceTests
     {
         [Fact]
-        public void GetBalance_ReturnsActualAccountBalancecWithIdEqualOne()
+        public void GetBalance_AccountIdIs1_ReturnsActualAccountBalance()
         {
             int id = 1;
             decimal expected = 40;
@@ -20,7 +20,7 @@ namespace BankAppWA.Services.Tests.BalanceServices
         }
 
         [Fact]
-        public void GetBalance_ThrowsAccountExceptionWhenIdIs100()
+        public void GetBalance_InvalidAccountId_ThrowsAccountException()
         {
             int id = 100;
             var expectedMessage = "There is no account with this ID.";
@@ -31,7 +31,7 @@ namespace BankAppWA.Services.Tests.BalanceServices
         }
 
         [Fact]
-        public void Deposit_CheckAccountWithIdEqualOneBalanceAfterAdding20_Returns60() 
+        public void Deposit_CheckAccountBalanceWithIdEqualOne_Add30_Returns70() 
         {
             int id = 1;
             decimal amount = 30;
@@ -44,7 +44,7 @@ namespace BankAppWA.Services.Tests.BalanceServices
         }
 
         [Fact]
-        public void Deposit_ThrowsAccountExceptionWhenIdIs100()
+        public void Deposit_InvalidAccountId_ThrowsAccountException()
         {
             int id = 100;
             decimal amount = 10;
@@ -56,7 +56,7 @@ namespace BankAppWA.Services.Tests.BalanceServices
         }
 
         [Fact]
-        public void Withdraw_CheckAccountWithIdEqualOneBalanceAfterDecrease10_Returns39_5()
+        public void Withdraw_CheckAccountBalanceWithIdEqualOne_Decrease15_Returns39_5()
         {
             int id = 1;
             decimal amount = 15;
@@ -69,7 +69,7 @@ namespace BankAppWA.Services.Tests.BalanceServices
         }
 
         [Fact]
-        public void Withdraw_ThrowsAccountExceptionWhenIdIs100()
+        public void Withdraw_InvalidAccountId_ThrowsAccountException()
         {
             int id = 100;
             decimal amount = 10;
@@ -81,7 +81,7 @@ namespace BankAppWA.Services.Tests.BalanceServices
         }
 
         [Fact]
-        public void Withdraw_ThrowsInsufficientFundsExceptionWhenAmountIs1000()
+        public void Withdraw_AmountMoreThanAllowedOverdraft_InsufficientFundsException()
         {
             int id = 1;
             decimal amount = 1000;
@@ -93,7 +93,7 @@ namespace BankAppWA.Services.Tests.BalanceServices
         }
 
         [Fact]
-        public void TransferMoney_AccountWithIdEqualOneBalanceAfterDecrease10Returns49_5_AccountWithIdEqual2BalanceAfterAdding10ReturnsNewBalance()
+        public void TransferMoney_AccountIdIs1_BalanceAfterDecreasing15_Returns49_5_AccountIdIs2_BalanceAfterAdding15_Returns25()
         {
             int outputId = 1;
             int inputId = 2;
@@ -110,7 +110,7 @@ namespace BankAppWA.Services.Tests.BalanceServices
         }
 
         [Fact]
-        public void TranferMoney_ThrowsTransferingMoneyExceptionWhenIdIs100()
+        public void TranferMoney_InvalidAccountId_TransferingMoneyException()
         {
             int id = 100;
             TransferModel transferModel = new() { Amount = 15, IBAN = 240827097991886860 };
@@ -122,7 +122,7 @@ namespace BankAppWA.Services.Tests.BalanceServices
         }
 
         [Fact]
-        public void TranferMoney_ThrowsTransferingMoneyExceptionWhenIbanIs100()
+        public void TranferMoney_InvalidIBAN_TransferingMoneyException()
         {
             int id = 1;
             TransferModel transferModel = new() { Amount = 15, IBAN = 100 };
@@ -134,7 +134,7 @@ namespace BankAppWA.Services.Tests.BalanceServices
         }
 
         [Fact]
-        public void TransferMoney_ThrowsInsufficientFundsExceptionWhenAmountIs1000()
+        public void TransferMoney_AmountMoreThanAllowedOverdraft_InsufficientFundsException()
         {
             int id = 1;
             decimal amount = 1000;
@@ -145,7 +145,7 @@ namespace BankAppWA.Services.Tests.BalanceServices
             Assert.Equal(expectedMessage, ex.Message);
         }
 
-        public void GetTransferFee_Returns0_5WhenAccountTypeIdIs1()
+        public void GetTransferFee_AccountTypeIdIs1_Returns0_5()
         {
             int accountTypeId = 1;
             decimal expected = 0.5M;

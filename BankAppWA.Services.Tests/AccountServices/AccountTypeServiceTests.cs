@@ -7,7 +7,7 @@ namespace BankAppWA.Services.Tests.AccountServices
         [Theory]
         [InlineData(1, "Checking")]
         [InlineData(2, "Saving")]
-        public void GetAccountType_ReturnsStringAccountTypeByAccountTypeId(int accountTypeId, string expected)
+        public void GetAccountType_ByAccountTypeId_ReturnsStringAccountType(int accountTypeId, string expected)
         {
             string actual = AccountTypeService.GetAccountType(accountTypeId);
 

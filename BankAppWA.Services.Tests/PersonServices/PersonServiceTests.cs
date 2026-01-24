@@ -9,7 +9,7 @@ namespace BankAppWA.Services.Tests.PersonServices
     public class PersonServiceTests
     {
         [Fact]
-        public void GetPerson_ReturnsPersonWithIdEqualOne()
+        public void GetPerson_PersonIdIs1_ReturnsPersonData()
         {
             int id = 1;
             Person person = new Person()
@@ -26,7 +26,7 @@ namespace BankAppWA.Services.Tests.PersonServices
         }
 
         [Fact]
-        public void GetPersonView_ReturnsPersonWithIdEqualOne()
+        public void GetPersonView_PersonIdIs1_ReturnsPersonData()
         {
             int id = 1;
             PersonViewModel person = new()
@@ -42,7 +42,7 @@ namespace BankAppWA.Services.Tests.PersonServices
         }
 
         [Fact]
-        public void UpdatePerson_ChangePersonNameAndSurnameWithIdEqualOne()
+        public void UpdatePerson_PersonIdIs1_ChangePersonNameAndSurname()
         {
             int id = 1;
             PersonViewModel person = new()
@@ -59,7 +59,7 @@ namespace BankAppWA.Services.Tests.PersonServices
         }
 
         [Fact]
-        public void GetPerson_ThrowsPersonExceptionWhenIdIs100()
+        public void GetPerson_InvalidPersonId_PersonException()
         {
             int id = 100;
             var expectedMessage = "There is no person with this ID.";
@@ -70,7 +70,7 @@ namespace BankAppWA.Services.Tests.PersonServices
         }
 
         [Fact]
-        public void GetPersonView_ThrowsPersonExceptionWhenIdIs100()
+        public void GetPersonView_InvalidPersonId_PersonException()
         {
             int id = 100;
             var expectedMessage = "There is no person with this ID.";
@@ -81,7 +81,7 @@ namespace BankAppWA.Services.Tests.PersonServices
         }
 
         [Fact]
-        public void UpdatePerson_ThrowsPersonExceptionWhenIdIs100()
+        public void UpdatePerson_InvalidPersonId_PersonException()
         {
             int id = 100;
             PersonViewModel person = new() { Name = "Ivan", Surname = "Ivanov" };
@@ -93,7 +93,7 @@ namespace BankAppWA.Services.Tests.PersonServices
         }
 
         [Fact]
-        public void RemovePerson_ThrowsPersonExceptionWhenIdIs100()
+        public void RemovePerson_InvalidPersonId_PersonException()
         {
             int id = 100;
             var expectedMessage = "There is no person with this ID.";

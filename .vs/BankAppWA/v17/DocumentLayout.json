@@ -3,12 +3,8 @@
   "WorkspaceRootPath": "D:\\study\\BankAppWA\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FDA8018F-3DA8-454B-A603-07CB95BB368F}|BankAppWA.Services.Tests\\BankAppWA.Services.Tests.csproj|d:\\study\\bankappwa\\bankappwa.services.tests\\accountservices\\accountservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FDA8018F-3DA8-454B-A603-07CB95BB368F}|BankAppWA.Services.Tests\\BankAppWA.Services.Tests.csproj|solutionrelative:bankappwa.services.tests\\accountservices\\accountservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|d:\\study\\bankappwa\\bankappwa.services\\accountservices\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{976A0A97-0086-4ED6-A38E-EC9537A4AF97}|BankAppWA.Services\\BankAppWA.Services.csproj|solutionrelative:bankappwa.services\\accountservices\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FDA8018F-3DA8-454B-A603-07CB95BB368F}|BankAppWA.Services.Tests\\BankAppWA.Services.Tests.csproj|d:\\study\\bankappwa\\bankappwa.services.tests\\personservices\\personservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA8018F-3DA8-454B-A603-07CB95BB368F}|BankAppWA.Services.Tests\\BankAppWA.Services.Tests.csproj|solutionrelative:bankappwa.services.tests\\personservices\\personservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,27 +19,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "AccountServiceTests.cs",
-              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Services.Tests\\AccountServices\\AccountServiceTests.cs",
-              "RelativeDocumentMoniker": "BankAppWA.Services.Tests\\AccountServices\\AccountServiceTests.cs",
-              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Services.Tests\\AccountServices\\AccountServiceTests.cs",
-              "RelativeToolTip": "BankAppWA.Services.Tests\\AccountServices\\AccountServiceTests.cs",
-              "ViewState": "AgIAADgAAAAAAAAAAAAgwEMAAAAOAAAAAAAAAA==",
+              "Title": "PersonServiceTests.cs",
+              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Services.Tests\\PersonServices\\PersonServiceTests.cs",
+              "RelativeDocumentMoniker": "BankAppWA.Services.Tests\\PersonServices\\PersonServiceTests.cs",
+              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Services.Tests\\PersonServices\\PersonServiceTests.cs",
+              "RelativeToolTip": "BankAppWA.Services.Tests\\PersonServices\\PersonServiceTests.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAkwF8AAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-23T07:53:35.524Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AccountService.cs",
-              "DocumentMoniker": "D:\\study\\BankAppWA\\BankAppWA.Services\\AccountServices\\AccountService.cs",
-              "RelativeDocumentMoniker": "BankAppWA.Services\\AccountServices\\AccountService.cs",
-              "ToolTip": "D:\\study\\BankAppWA\\BankAppWA.Services\\AccountServices\\AccountService.cs",
-              "RelativeToolTip": "BankAppWA.Services\\AccountServices\\AccountService.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAYwD0AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-23T07:54:02.369Z",
+              "WhenOpened": "2026-01-24T14:41:01.529Z",
               "EditorCaption": ""
             }
           ]

@@ -9,7 +9,7 @@ namespace BankAppWA.Services.Tests.AccountServices
     public class AccountServiceTests
     {
         [Fact]
-        public void GetAccountView_ReturnsAccountWithIdEqualOne()
+        public void GetAccountView_AccountIdIs1_ReturnsAccountData()
         {
             int id = 1;
             AccountViewModel account = new()
@@ -26,7 +26,7 @@ namespace BankAppWA.Services.Tests.AccountServices
         }
 
         [Fact]
-        public void GetAccountView_ThrowsAccountExceptionWhenIdIs100()
+        public void GetAccountView_InvalidAccountId_ThrowsAccountException()
         {
             int id = 100;
             var expectedMessage = "There is no account with this ID.";
@@ -37,7 +37,7 @@ namespace BankAppWA.Services.Tests.AccountServices
         }
 
         [Fact]
-        public void UpdateAccount_ChangeAcountNameWithIdEqualOne()
+        public void UpdateAccount_AccountIdIs1_ChangeAcountName()
         {
             int id = 1;
             string newAccountName = "PetrovUpdatedCheckingAccount";
@@ -55,7 +55,7 @@ namespace BankAppWA.Services.Tests.AccountServices
         }
 
         [Fact]
-        public void UpdateAccount_ThrowsAccountExceptionWhenIdIs100()
+        public void UpdateAccount_InvalidAccountId_ThrowsAccountException()
         {
             int id = 100;
             var expectedMessage = "There is no account with this ID.";
@@ -66,7 +66,7 @@ namespace BankAppWA.Services.Tests.AccountServices
         }
 
         [Fact]
-        public void CreateAccount_ThrowsCreatingAccountExceptionWhenAccountTypeIdIs100()
+        public void CreateAccount_InvalidAccountTypeId_ThrowsCreatingAccountException()
         {
             AccountCreatingModel account = new() { AccountTypeId = 100, AccountName = "Name", PersonId = 1 };
             var expectedMessage = "You enter incorrect value PersonId or AccountTypeId.";
@@ -77,7 +77,7 @@ namespace BankAppWA.Services.Tests.AccountServices
         }
 
         [Fact]
-        public void CreateAccount_ThrowsCreatingAccountExceptionWhenPersonIdIs100()
+        public void CreateAccount_InvalidPersonId_ThrowsCreatingAccountException()
         {
             AccountCreatingModel account = new() { AccountTypeId = 1, AccountName = "Name", PersonId = 100 };
             var expectedMessage = "You enter incorrect value PersonId or AccountTypeId.";
@@ -88,7 +88,7 @@ namespace BankAppWA.Services.Tests.AccountServices
         }
 
         [Fact]
-        public void RemoveAccount_ThrowsAccountExceptionWhenIdIs100()
+        public void RemoveAccount_InvalidAccountId_ThrowsAccountException()
         {
             int id = 100;
             var expectedMessage = "There is no account with this ID.";
